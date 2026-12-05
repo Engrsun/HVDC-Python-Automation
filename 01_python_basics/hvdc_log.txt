@@ -1,0 +1,5 @@
+[INFO] 14:00:01 Voltage: 320.5 kV
+[WARN] 14:00:05 Current spike detected: 45.2 A
+[TRIP] 14:00:06 Protection Relay Tripped
+[INFO] 14:01:00 System Reset
+[TRIP] 14:15:22 Overvoltage Protection Tripped

@@ -1,0 +1,18 @@
+spec: "1.0"
+devices:
+  hvdc_relay:
+    eom:
+      ASRL INSTR:
+        q: "\r\n"
+        r: "\n"
+    error: ERROR
+    dialogues:
+      - q: "*IDN?"
+        r: "Sunberg Energy, HVDC C&P, SN12345, v1.0"
+      - q: "MEAS:VOLT?"
+        r: "{RANDOM(220, 240, 1):.2f}"  # Simulates a random voltage reading
+      - q: "STAT:TRIP?"
+        r: "0"  # No trip detected
+resources:
+  ASRL1::INSTR:
+    device: hvdc_relay
