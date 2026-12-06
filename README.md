@@ -1,7 +1,7 @@
 # HVDC Python Automation Portfolio
 
 **Author:** Hyginus Ugwuanyi
-**Domain:** HVDC Control & Protection Integration * Verification & Test Automation
+**Domain:** HVDC Control & Protection Integration & Verification & Test Automation
 
 ## 📌 Overview
 This repository documents my ongoing professional development, expanding my existing test automation experience in HVDC Control & Protection (C&P) integration and verification into custom Python-based frameworks. 
